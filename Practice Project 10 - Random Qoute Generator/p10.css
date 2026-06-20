@@ -1,0 +1,24 @@
+body
+{
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: lavenderblush;
+}
+
+button{
+    border-radius: 50px;
+    transition:0.1s;  
+}
+
+button:hover
+{
+    transform:scale(1.1);
+}
+
+.quote
+{
+    font-size: 40px;
+}

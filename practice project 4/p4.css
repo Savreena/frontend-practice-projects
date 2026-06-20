@@ -1,0 +1,90 @@
+body
+{
+    display: flex;
+    justify-content: center; /* Centers horizontally */
+    align-items: center;     /* Centers vertically */
+    height:100vh;
+
+    background-color: #1e1e1e;
+    color: white;
+    
+}
+
+
+.outer
+{
+    display: flex;
+    flex-direction: column;
+    padding:50px;
+    gap:60px;
+    background-color: rgb(5, 99, 75);
+    width:350px;
+    height: 470px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 60px;
+    box-shadow: 20px 20px 20px rgba(248, 10, 248, 0.2);
+}
+
+.top
+{
+    display: flex;
+    height: 150px;
+    transition:0.3s
+}
+
+.top:hover
+{
+
+  transform:scale(1.2);
+}
+
+img
+{
+  display: flex;
+  border-radius: 100px;  
+}
+
+.songname
+{
+    display: flex;
+    font-size: 30px;
+}
+
+.artist
+{
+   display: flex;
+   font-size: 25px;  
+}
+
+button
+{
+    display: flex;
+    font-size: 20px;
+    
+    padding: 10px 20px;
+    font-weight: bold;
+    border-radius: 10px;
+    background-color: black; /*background color*/
+    color:white;  /*text color*/
+    cursor:pointer;
+    transition: 0.3s;
+}
+
+button:hover
+{
+    background-color: purple;
+    transform:scale(1.1);
+}
+
+.controls
+{
+    display: flex;
+    gap:10px;
+}
+
+.slider
+{
+  display: flex;
+  background-color: rgb(12, 12, 12);  
+}

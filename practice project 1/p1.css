@@ -1,0 +1,68 @@
+.top
+{
+    display:flex;
+    padding: 10px;
+    justify-content: center;
+}
+
+.para
+{
+    width: 70%;
+    margin: auto;
+    text-align: center;
+}
+
+.container
+{
+    display:flex;
+    justify-content: center;
+}
+
+img {
+    transition: 1.05s;
+}
+
+img:hover {
+    transform: scale(1.4);
+}
+
+.fav
+{
+    display:flex;
+    justify-content: center;
+}
+
+.types
+{
+    display:flex;
+    justify-content: center;
+}
+
+.link1
+{
+    display:flex;
+    justify-content: center;
+}
+
+.link2
+{
+    display:flex;
+    justify-content: center;
+}
+
+button {
+    padding: 10px 20px;
+    border-radius: 8px;
+    transition: 0.4s;
+}
+
+button:hover {
+    background-color: purple;
+    color: white;
+    transform: scale(1.1);
+}
+
+body 
+{
+    background: linear-gradient(to right, pink, purple);
+}
